@@ -1,12 +1,15 @@
 ---
 name: aitrans-video-workflow
-display_name: AITrans 视频翻译工作流
-display_name_en: AITrans Video Translation Workflow
 description: Translate and dub videos with the connected AITrans.Video tools. Upload a video, get a quote, start the task within the user's credit allowance or after their confirmation, follow progress, then edit the finished translation (lines, speaker voices, splits), get Jianying/CapCut drafts and download the files. Use when the user wants to translate, dub or re-voice a video, or work with an existing AITrans.Video task.
-description_zh: 用已连接的 AITrans.Video 工具翻译并配音视频：上传、报价、在点数额度内或经用户确认后开始任务、跟踪进度，完成后修改译文、换说话人音色、拆分句子，生成剪映 / CapCut 草稿并下载成品。
-description_en: Translate and dub videos with the connected AITrans.Video tools, from upload and quote to editing, Jianying/CapCut drafts and downloads, with credit-allowance spend reporting.
-version: 0.2.0
-author: AITrans.Video
+license: MIT
+compatibility: Needs the AITrans.Video remote MCP server (https://aitrans.video/api/ai) connected in the agent, signed in with OAuth.
+metadata:
+  display_name: "AITrans 视频翻译工作流"
+  display_name_en: "AITrans Video Translation Workflow"
+  description_zh: "用已连接的 AITrans.Video 工具翻译并配音视频：上传、报价、在点数额度内或经用户确认后开始任务、跟踪进度，完成后修改译文、换说话人音色、拆分句子，生成剪映 / CapCut 草稿并下载成品。"
+  description_en: "Translate and dub videos with the connected AITrans.Video tools, from upload and quote to editing, Jianying/CapCut drafts and downloads, with credit-allowance spend reporting."
+  version: "0.2.0"
+  author: "AITrans.Video"
 ---
 
 # AITrans.Video workflow
