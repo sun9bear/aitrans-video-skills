@@ -1,0 +1,15 @@
+{
+  "name": "aitrans-video",
+  "description": "AITrans.Video for Claude Code",
+  "owner": {
+    "name": "AITrans.Video",
+    "email": "support@aitrans.video"
+  },
+  "plugins": [
+    {
+      "name": "aitrans-video",
+      "source": "./",
+      "description": "Translate and dub videos with AITrans.Video: the remote MCP server plus a workflow skill (quotes and credit allowance, editing, Jianying/CapCut drafts, downloads)."
+    }
+  ]
+}

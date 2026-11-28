@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aitrans": {
+      "type": "http",
+      "url": "https://aitrans.video/api/ai"
+    }
+  }
+}
