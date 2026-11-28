@@ -10,6 +10,7 @@
   },
   "homepage": "https://aitrans.video/connect",
   "repository": "https://github.com/sun9bear/aitrans-video-skills",
+  "license": "MIT",
   "keywords": [
     "video-translation",
     "dubbing",

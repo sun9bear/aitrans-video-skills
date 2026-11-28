@@ -54,4 +54,4 @@ https://aitrans.video/connect 。支持 MCP Skills 扩展的客户端会自动�
 连接和报价本身不扣费。授权时可选的点数额度（默认不开）内，新翻译与快捷版解锁无需再次确认，每次结果都会告诉你扣了多少、还剩多少；
 超出额度只认应用自己的确认表单或网站页面。
 
-Support: support@aitrans.video
+Support: support@aitrans.video · License: [MIT](LICENSE)
