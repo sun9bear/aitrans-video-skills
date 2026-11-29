@@ -35,7 +35,7 @@ The server is `https://aitrans.video/api/ai` (remote MCP over HTTPS, no trailing
    - Otherwise give the user `upload_url`; they choose and share the file on the website.
    - A file attached in chat (only where `import_translation_attachment` is listed): call it after the user confirms they hold the rights.
    - Then call `get_translation_upload` at least 5 seconds apart until `ready`, and keep its `source` exactly.
-3. `prepare_translation` with that source and the chosen options (obey the live schema). Tell the user the credits, settings and expiry.
+3. `prepare_translation` with that source and the chosen options (obey the live schema). Set `remove_background_audio: true` only when the user asks to drop the original music and ambient sound for faster dubbing; the result then has only the dubbed voice. Tell the user the credits, settings and expiry.
 4. `create_translation` with the same `intent_id`, following the money rules.
 5. `get_translation` every `poll_after_seconds` (about 30 s). Processing takes minutes; if it is still running after a few checks, give the user the project link and let them ask later.
 6. `get_translation_result` lists the project page and finished outputs.

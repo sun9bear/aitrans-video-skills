@@ -1,7 +1,7 @@
 {
   "name": "aitrans-video",
   "displayName": "AITrans.Video",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Translate and dub videos with AITrans.Video: the remote MCP server plus a workflow skill (quotes and credit allowance, editing, Jianying/CapCut drafts, downloads).",
   "author": {
     "name": "AITrans.Video",
